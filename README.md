@@ -75,3 +75,4 @@ docker compose exec api python scripts/seed.py
 - RLS Postgres non active (controle scope au niveau API).
 - LLM local non active par defaut (template IA rule-based livre).
 "# hack-_for_hope" 
+# hack-_for_hope
