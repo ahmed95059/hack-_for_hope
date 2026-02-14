@@ -1,0 +1,64 @@
+import enum
+
+
+class RoleEnum(str, enum.Enum):
+    DECLARANT = "DECLARANT"
+    PSYCHOLOGUE = "PSYCHOLOGUE"
+    RESPONSABLE_SOCIAL = "RESPONSABLE_SOCIAL"
+    SAFEGUARDING = "SAFEGUARDING"
+    DIRECTEUR_VILLAGE = "DIRECTEUR_VILLAGE"
+    NATIONAL = "NATIONAL"
+    ADMIN_IT = "ADMIN_IT"
+
+
+class UrgencyEnum(str, enum.Enum):
+    LOW = "LOW"
+    MEDIUM = "MEDIUM"
+    HIGH = "HIGH"
+    CRITICAL = "CRITICAL"
+
+
+class ReportStatusEnum(str, enum.Enum):
+    SUBMITTED = "SUBMITTED"
+    TRIAGED = "TRIAGED"
+    ASSIGNED = "ASSIGNED"
+    IN_ASSESSMENT = "IN_ASSESSMENT"
+    AWAITING_VILLAGE_DECISION = "AWAITING_VILLAGE_DECISION"
+    FOLLOW_UP = "FOLLOW_UP"
+    AWAITING_NATIONAL_REVIEW = "AWAITING_NATIONAL_REVIEW"
+    CLOSED = "CLOSED"
+
+
+class TriageCategoryEnum(str, enum.Enum):
+    SAFEGUARDING = "SAFEGUARDING"
+    CARE = "CARE"
+    FALSE_ALERT = "FALSE_ALERT"
+
+
+class SLAPhaseEnum(str, enum.Enum):
+    PHASE_24H = "PHASE_24H"
+    PHASE_12H = "PHASE_12H"
+
+
+class SLAStatusEnum(str, enum.Enum):
+    ACTIVE = "ACTIVE"
+    BREACHED = "BREACHED"
+    MET = "MET"
+
+
+class AttachmentStatusEnum(str, enum.Enum):
+    PENDING_UPLOAD = "PENDING_UPLOAD"
+    PENDING_SCAN = "PENDING_SCAN"
+    CLEAN = "CLEAN"
+    QUARANTINED = "QUARANTINED"
+    REDACTION_REQUIRED = "REDACTION_REQUIRED"
+    REDACTED_DONE = "REDACTED_DONE"
+
+
+class FormTypeEnum(str, enum.Enum):
+    INITIAL = "INITIAL"
+    EVALUATION = "EVALUATION"
+    FOLLOW_UP = "FOLLOW_UP"
+    DPE = "DPE"
+    FINAL = "FINAL"
+    ADVISORY = "ADVISORY"
